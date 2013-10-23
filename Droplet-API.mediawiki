@@ -1,17 +1,20 @@
 == System Initialization and Status ==
 
-|| *Function Name* || *Hardware* || *Simulator* || *Returns* || *Args* || *Notes & Description* ||
-|| `init_all_systems` || Yes || Yes || `void` || `void` || Initializes/resets all of the Droplet's subsystems. ||
-|| `reset_rgb_led` || *No* || Yes || `void` || `void` || Resets the rgb led. ||
-|| `reset_rgb_sensor` || *No* || Yes || `void` || `void` || Resets the rgb sensor ||
-|| `reset_ir_sensor` || *No* || Yes || `void` || `uint8_t sensor_num` || `sensor_num` - The sensor number to reset (0 to 5). ||
-|| `reset_motors` || *No* || Yes || `void` || `void` || Resets the Droplet's motor subsystem. ||
-|| `reset_timers` || *No* || Yes || `void` || `void` || (Should be Deprecated) Resets all the droplet timers in the simulator. Would like to replace timers in sim with callback functions. ||
-|| `leg1_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. ||
-|| `leg2_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. ||
-|| `leg3_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. ||
-|| `cap_status` || Yes || *No* || `int8_t` || `void` || Returns 0 if capacitor is with normal range (2.8v - 5v), +1 if cap is too high (>5v), -1 if cap is too low (<2.8v). ||
-|| `droplet_reboot` || Yes || *No* || `void` || `void` || Resets the droplet. Used to break out of infinite loop (?). ||
+{| 
+| *Function Name* || *Hardware* || *Simulator* || *Returns* || *Args* || *Notes & Description* |-
+|| `init_all_systems` || Yes || Yes || `void` || `void` || Initializes/resets all of the Droplet's subsystems. |-
+|| `reset_rgb_led` || *No* || Yes || `void` || `void` || Resets the rgb led. |-
+|| `reset_rgb_sensor` || *No* || Yes || `void` || `void` || Resets the rgb sensor |-
+|| `reset_ir_sensor` || *No* || Yes || `void` || `uint8_t sensor_num` || `sensor_num` - The sensor number to reset (0 to 5). |-
+|| `reset_motors` || *No* || Yes || `void` || `void` || Resets the Droplet's motor subsystem. |-
+|| `reset_timers` || *No* || Yes || `void` || `void` || (Should be Deprecated) Resets all the droplet timers in the simulator. Would like to replace timers in sim with callback functions. |-
+|| `leg1_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. |-
+|| `leg2_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. |-
+|| `leg3_status` || Yes || Yes || `int8_t` || `void` || (Replace with `leg_status(uint8_t leg)`). Returns 0 if floating, +1 if powered, -1 if grounded. |-
+|| `cap_status` || Yes || *No* || `int8_t` || `void` || Returns 0 if capacitor is with normal range (2.8v - 5v), +1 if cap is too high (>5v), -1 if cap is too low (<2.8v). |-
+|| `droplet_reboot` || Yes || *No* || `void` || `void` || Resets the droplet. Used to break out of infinite loop (?). 
+|}
+
 
 == Motion Subsystem ==
 
