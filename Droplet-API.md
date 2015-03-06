@@ -1,3 +1,6 @@
+# !!! OUT OF DATE !!!
+## See droplet_code/docs/DropletAPI.h for more up-to-date API information
+
 ## System Initialization and Status
 
 | *Function Name* | *Hardware* | *Simulator* | *Returns* | *Args* | *Notes & Description* |
